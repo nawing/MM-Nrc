@@ -3903,6 +3903,18 @@ var nrc_default = [
     wiki_township_en: "Pyinmana"
   },
   {
+    township: "PYINOOLWIN",
+    township_en: "PYIN OO LWIN",
+    township_mm: "\u1015\u103C\u1004\u103A\u1026\u1038\u101C\u103D\u1004\u103A",
+    township_code_en: "PAOULA",
+    township_code_mm: "\u1015\u1009\u101C",
+    state_code: "9",
+    state_en: "Mandalay",
+    state_mm: "\u1019\u1014\u1039\u1010\u101C\u1031\u1038\u1010\u102D\u102F\u1004\u103A\u1038\u1012\u1031\u101E\u1000\u103C\u102E\u1038",
+    wiki_township_mm: "\u1015\u103C\u1004\u103A\u1026\u1038\u101C\u103D\u1004\u103A",
+    wiki_township_en: "Pyin Oo Lwin"
+  },
+  {
     township: "PYINSALU",
     township_en: "PYIN SA LU",
     township_mm: "\u1015\u103C\u1004\u103A\u1005\u101C\u1030",
@@ -5254,7 +5266,7 @@ var MMNrc = class {
    */
   parseNrc(nrcString) {
     const cleanStr = nrcString.replace(/\s+/g, "");
-    const regex = /^([0-9၁-၉]{1,2})\/([a-zA-Z]+|[\u1000-\u109F]+)\(([a-zA-Z]+\vert{}[\u1000-\u109F]+)\)([0-9၁-၉]{6})$/;
+    const regex = /^([0-9၁-၉]{1,2})\/([a-zA-Z\u1000-\u109F]+)\(([a-zA-Z\u1000-\u109F]+)\)([0-9၁-၉]{6})$/;
     const match = cleanStr.match(regex);
     if (!match) {
       throw new Error(`Invalid NRC format provided: ${nrcString}`);

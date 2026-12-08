@@ -58,8 +58,8 @@ describe('MMNrc Package', () => {
   });
 
   it('7. should convert a valid Myanmar NRC completely into English format', () => {
-    const result = mmnrc.formatNrc('၁/ကပတ(နိုင်)၁၂၃၄၅၆', 'en');
-    expect(result).toBe('1/KAPATA(N)123456');
+    const result = mmnrc.formatNrc('၁/မကန(နိုင်)၁၆၆၉၇၂', 'en');
+    expect(result).toBe('1/MAKANA(N)166972');
   });
 
   it('8. should throw an error when provided an invalid NRC format', () => {
